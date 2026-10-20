@@ -249,6 +249,37 @@
                 <!-- TODO: chạy dashboard Dash trong Colab, chụp màn hình rồi lưu images/p2_dashboard.png và thêm 1 <figure> ở đây -->
                 <a href="https://colab.research.google.com/drive/19fwt1Pok6ik9NRHemRrf_Sghx2VMj44y?usp=sharing" class="btn" target="_blank" rel="noopener">Xem mã nguồn trên Google Colab</a>
             </article>
+
+            <article class="project-item">
+                <h3>Phân tích đơn hàng đa kênh trên Lazada, Shopee và TikTok Shop</h3>
+                <p class="tech">Python, Pandas, Google Colab, XlsxWriter, Parquet</p>
+                <dl>
+                    <dt>Bài toán</dt>
+                    <dd>Gom dữ liệu đơn hàng từ ba sàn thương mại điện tử có định dạng khác nhau về một bảng chuẩn, để đo doanh thu (GMV), sản phẩm bán chạy và tỷ lệ hủy, hoàn đơn theo nền tảng và cửa hàng.</dd>
+                    <dt>Cách làm</dt>
+                    <dd>
+                        <ul class="steps">
+                            <li>Đọc dữ liệu thô của từng sàn (Excel nhiều sheet cho Lazada, CSV cho Shopee và TikTok Shop), loại dòng trùng, làm sạch cột tiền và đưa về cùng một bộ cột chuẩn.</li>
+                            <li>Thống nhất trạng thái đơn của ba sàn thành bốn nhóm: Completed, In Transit, Cancelled, Returned.</li>
+                            <li>Shopee có dòng số lượng âm. Trước khi lấy giá trị tuyệt đối, kiểm tra xem tiền đơn có khớp công thức |Số lượng| x Đơn giá hay không.</li>
+                            <li>Ghép với bảng SKU master để lấy tên sản phẩm và danh mục, kiểm tra SKU trùng, SKU không ánh xạ được (gán nhóm Unmapped) và tên sản phẩm không nhất quán. Phép ghép được ràng buộc many-to-one để không làm đổi số dòng.</li>
+                            <li>Tính GMV trên các đơn Completed và In Transit theo tháng, nền tảng, cửa hàng, đối chiếu tổng GMV trước và sau khi nhóm. Lập top 10 SKU theo số lượng và doanh thu cho toàn công ty và từng cửa hàng.</li>
+                            <li>Tính tỷ lệ hủy và tỷ lệ hoàn ở cấp đơn hàng (một đơn nhiều dòng chỉ tính một lần), theo nền tảng và theo cửa hàng.</li>
+                        </ul>
+                    </dd>
+                    <dt>Kết quả</dt>
+                    <dd>
+                        <ul class="steps">
+                            <li>Một bảng đơn hàng chuẩn hóa cho cả ba sàn, xuất ra Parquet để dùng cho các bước phân tích sau.</li>
+                            <li>Chín bảng phân tích xuất ra một file Excel: GMV theo tháng, nền tảng và cửa hàng; top 10 SKU theo số lượng và doanh thu; tỷ lệ hủy, hoàn theo nền tảng và cửa hàng.</li>
+                        </ul>
+                    </dd>
+                    <dt>Hạn chế</dt>
+                    <dd class="note">GMV tính cả các đơn đang giao (In Transit), nên có thể cao hơn doanh thu thực nhận nếu một phần trong số đó bị hủy hoặc hoàn sau này.</dd>
+                </dl>
+                <!-- TODO: chạy notebook với dữ liệu thật, rồi thêm 1-2 số liệu nổi bật vào mục Kết quả (ví dụ GMV theo nền tảng, tỷ lệ hủy cao nhất) và 1 biểu đồ nếu có -->
+                <a href="https://colab.research.google.com/drive/1i55v1eCfjp3tTymFOWyCm-1kSm29rqM8?usp=sharing" class="btn" target="_blank" rel="noopener">Xem mã nguồn trên Google Colab</a>
+            </article>
         </section>
 
         <section id="experience">

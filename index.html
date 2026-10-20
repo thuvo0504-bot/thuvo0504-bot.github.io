@@ -261,7 +261,7 @@
                         <ul class="steps">
                             <li>Đọc dữ liệu thô của từng sàn (Excel nhiều sheet cho Lazada, CSV cho Shopee và TikTok Shop), loại dòng trùng, làm sạch cột tiền và đưa về cùng một bộ cột chuẩn.</li>
                             <li>Thống nhất trạng thái đơn của ba sàn thành bốn nhóm: Completed, In Transit, Cancelled, Returned.</li>
-                            <li>Shopee có dòng số lượng âm. Trước khi lấy giá trị tuyệt đối, kiểm tra xem tiền đơn có khớp công thức |Số lượng| x Đơn giá hay không.</li>
+                            <li>Shopee có dòng số lượng âm. Trước khi lấy giá trị tuyệt đối, kiểm tra xem tiền đơn có khớp công thức Số lượng x Đơn giá hay không.</li>
                             <li>Ghép với bảng SKU master để lấy tên sản phẩm và danh mục, kiểm tra SKU trùng, SKU không ánh xạ được (gán nhóm Unmapped) và tên sản phẩm không nhất quán. Phép ghép được ràng buộc many-to-one để không làm đổi số dòng.</li>
                             <li>Tính GMV trên các đơn Completed và In Transit theo tháng, nền tảng, cửa hàng, đối chiếu tổng GMV trước và sau khi nhóm. Lập top 10 SKU theo số lượng và doanh thu cho toàn công ty và từng cửa hàng.</li>
                             <li>Tính tỷ lệ hủy và tỷ lệ hoàn ở cấp đơn hàng (một đơn nhiều dòng chỉ tính một lần), theo nền tảng và theo cửa hàng.</li>

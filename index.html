@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio của Võ Thị Hồng Thu, Junior Data Analyst: phân khúc khách hàng P2P Lending và dự báo trễ đơn giao hàng bằng Python, SQL, PySpark.">
-    <title>Võ Thị Hồng Thu - Data Analyst Portfolio</title>
+    <meta name="description" content="Portfolio của Võ Thị Hồng Thu, Business & Data Analyst / Fresher SAP Functional Consultant: chuẩn hóa dữ liệu đơn hàng đa kênh & SKU Master, dự báo trễ đơn giao hàng và phân khúc khách hàng P2P Lending.">
+    <title>Võ Thị Hồng Thu - Business & Data Analyst Portfolio</title>
     <style>
         :root {
             --primary-color: #0f172a;
@@ -91,8 +91,9 @@
             margin-top: 1rem;
         }
         .btn:hover { background-color: #1d4ed8; }
-        .timeline-item + .timeline-item { margin-top: 1rem; }
-        .timeline-item .when { color: var(--muted); font-size: 0.9rem; }
+        .timeline-item + .timeline-item { margin-top: 1.25rem; }
+        .timeline-item .when { color: var(--muted); font-size: 0.9rem; margin-bottom: 0.25rem; }
+        .timeline-item p { margin: 0.25rem 0 0; }
         .cert-list { padding-left: 1.2rem; margin: 0.5rem 0 0; }
         .contact-list { list-style: none; padding: 0; margin: 0; }
         .contact-list li + li { margin-top: 0.4rem; }
@@ -117,10 +118,9 @@
 
     <header>
         <h1>Võ Thị Hồng Thu</h1>
-        <p>Junior Data Analyst | SQL, Python, Machine Learning</p>
+        <p>Business & Data Analyst | ERP / SAP Functional & Process Optimization</p>
         <div class="header-links">
-            <!-- TODO: thêm LinkedIn, ví dụ:
-            <a href="https://www.linkedin.com/in/ten-cua-ban" target="_blank" rel="noopener">LinkedIn</a> -->
+            <a class="primary" href="CV_Vo_Thi_Hong_Thu_SAP_Functional_Consultant.pdf" target="_blank" rel="noopener">Tải CV</a>
             <a href="mailto:vohongthu05@gmail.com">Email</a>
         </div>
     </header>
@@ -129,11 +129,21 @@
 
         <section id="about">
             <h2>Giới thiệu</h2>
-            <p>Tôi-sinh viên năm cuối ngành Công nghệ Tài chính tại Đại học Tài chính - Marketing (UFM), có kinh nghiệm thực tập tại Phòng Giải pháp số của Nam A Bank. Tôi làm việc với dữ liệu bằng Python, SQL và Excel, từ làm sạch, phân tích khám phá đến xây dựng mô hình học máy, và quan tâm đặc biệt đến các bài toán tín dụng và vận hành. Tôi đang tìm kiếm cơ hội làm việc ở vị trí Junior Data Analyst.</p>
+            <p>Cử nhân ngành Công nghệ Tài chính tại Đại học Tài chính - Marketing (UFM) (Đã tốt nghiệp – có giấy chứng nhận tốt nghiệp tạm thời), hiện đang thực tập Business / Data Analysis tại Sibafood và có kinh nghiệm thực tập tại Phòng Giải pháp số của Nam A Bank. Tôi làm việc với dữ liệu và quy trình bằng SQL, Python và Excel—từ chuẩn hóa dữ liệu chủ (Master Data), phân tích quy trình vận hành đến xây dựng báo cáo quản trị—với định hướng ứng dụng tư duy dữ liệu và phân tích nghiệp vụ để tối ưu vận hành doanh nghiệp và triển khai hệ thống ERP/SAP.</p>
         </section>
 
         <section id="skills">
             <h2>Kỹ năng</h2>
+            <div class="skill-group">
+                <h3>Nghiệp vụ, Quy trình & ERP</h3>
+                <ul class="skills-list">
+                    <li>Business Process Mapping</li>
+                    <li>Master Data Standardization (SKU)</li>
+                    <li>Requirement Analysis</li>
+                    <li>Functional Documentation</li>
+                    <li>Customer Journey Analysis</li>
+                </ul>
+            </div>
             <div class="skill-group">
                 <h3>Truy vấn và xử lý dữ liệu</h3>
                 <ul class="skills-list">
@@ -141,31 +151,91 @@
                     <li>Python (Pandas, NumPy)</li>
                     <li>PySpark</li>
                     <li>MongoDB</li>
-                    <li>Data Cleaning</li>
+                    <li>Data Cleaning & Reconciliation</li>
                 </ul>
             </div>
             <div class="skill-group">
-                <h3>Phân tích và mô hình hóa</h3>
+                <h3>Phân tích, Mô hình hóa & Báo cáo</h3>
                 <ul class="skills-list">
                     <li>EDA</li>
-                    <li>Scikit-Learn</li>
-                    <li>Customer Segmentation (K-Means)</li>
-                    <li>Logistic Regression</li>
-                </ul>
-            </div>
-            <div class="skill-group">
-                <h3>Trực quan hóa và báo cáo</h3>
-                <ul class="skills-list">
-                    <li>Matplotlib, Seaborn</li>
-                    <li>Dash Plotly</li>
+                    <li>Scikit-Learn (K-Means, Logistic Regression)</li>
                     <li>Advanced Excel (MOS Certified)</li>
-                    <li>PowerPoint</li>
+                    <li>Dash Plotly / Matplotlib / Seaborn</li>
+                    <li>Draw.io & Figma</li>
                 </ul>
             </div>
         </section>
 
         <section id="projects">
             <h2>Dự án</h2>
+
+            <article class="project-item">
+                <h3>Phân tích đơn hàng đa kênh trên Lazada, Shopee và TikTok Shop</h3>
+                <p class="tech">Python, Pandas, Google Colab, XlsxWriter, Parquet</p>
+                <dl>
+                    <dt>Bài toán</dt>
+                    <dd>Gom dữ liệu đơn hàng từ ba sàn thương mại điện tử có định dạng khác nhau về một bảng chuẩn, để đo doanh thu (GMV), sản phẩm bán chạy và tỷ lệ hủy, hoàn đơn theo nền tảng và cửa hàng.</dd>
+                    <dt>Cách làm</dt>
+                    <dd>
+                        <ul class="steps">
+                            <li>Đọc dữ liệu thô của từng sàn (Excel nhiều sheet cho Lazada, CSV cho Shopee và TikTok Shop), loại dòng trùng, làm sạch cột tiền và đưa về cùng một bộ cột chuẩn.</li>
+                            <li>Thống nhất trạng thái đơn của ba sàn thành bốn nhóm: Completed, In Transit, Cancelled, Returned.</li>
+                            <li>Shopee có dòng số lượng âm. Trước khi lấy giá trị tuyệt đối, kiểm tra xem tiền đơn có khớp công thức Số lượng x Đơn giá hay không.</li>
+                            <li>Ghép với bảng SKU master để lấy tên sản phẩm và danh mục, kiểm tra SKU trùng, SKU không ánh xạ được (gán nhóm Unmapped) và tên sản phẩm không nhất quán. Phép ghép được ràng buộc many-to-one để không làm đổi số dòng.</li>
+                            <li>Tính GMV trên các đơn Completed và In Transit theo tháng, nền tảng, cửa hàng, đối chiếu tổng GMV trước và sau khi nhóm. Lập top 10 SKU theo số lượng và doanh thu cho toàn công ty và từng cửa hàng.</li>
+                            <li>Tính tỷ lệ hủy và tỷ lệ hoàn ở cấp đơn hàng (một đơn nhiều dòng chỉ tính một lần), theo nền tảng và theo cửa hàng.</li>
+                        </ul>
+                    </dd>
+                    <dt>Kết quả</dt>
+                    <dd>
+                        <ul class="steps">
+                            <li>Một bảng đơn hàng chuẩn hóa cho cả ba sàn, xuất ra Parquet để dùng cho các bước phân tích sau.</li>
+                            <li>Chín bảng phân tích xuất ra một file Excel: GMV theo tháng, nền tảng và cửa hàng; top 10 SKU theo số lượng và doanh thu; tỷ lệ hủy, hoàn theo nền tảng và cửa hàng.</li>
+                        </ul>
+                    </dd>
+                    <dt>Hạn chế</dt>
+                    <dd class="note">GMV tính cả các đơn đang giao (In Transit), nên có thể cao hơn doanh thu thực nhận nếu một phần trong số đó bị hủy hoặc hoàn sau này.</dd>
+                </dl>
+                <a href="https://colab.research.google.com/drive/1i55v1eCfjp3tTymFOWyCm-1kSm29rqM8?usp=sharing" class="btn" target="_blank" rel="noopener">Xem mã nguồn trên Google Colab</a>
+            </article>
+
+            <article class="project-item">
+                <h3>Dự báo đơn giao hàng trễ và tối ưu chi phí vận hành</h3>
+                <p class="tech">Python, PySpark, MongoDB, Dash Plotly, Scikit-Learn, Open-Meteo API</p>
+                <dl>
+                    <dt>Bài toán</dt>
+                    <dd>Dự báo đơn hàng có nguy cơ giao trễ (trên 60 phút) để doanh nghiệp can thiệp sớm và giảm chi phí vận hành.</dd>
+                    <dt>Cách làm</dt>
+                    <dd>
+                        <ul class="steps">
+                            <li>Dữ liệu LaDe (Cainiao) về đơn giao hàng tại Trùng Khánh, 05-11/2023: 931.351 đơn thô, còn 829.307 đơn sau khi loại thời gian lỗi, tọa độ bất thường và ngoại lai thời gian giao.</li>
+                            <li>Tạo đặc trưng: khoảng cách (haversine), khung giờ, thời tiết theo giờ từ Open-Meteo API, lịch nghỉ lễ Trung Quốc, tương tác mưa và giờ cao điểm, mật độ đơn theo giờ.</li>
+                            <li>Kiến trúc dữ liệu: MongoDB Atlas lưu 206 chỉ số KPI theo ngày, giờ và thành phố cùng mẫu 20.000 đơn; PySpark Structured Streaming xử lý micro-batch và cập nhật trạng thái shipper; dashboard Dash tự làm mới mỗi 10 giây.</li>
+                            <li>So sánh Logistic Regression và Random Forest (class_weight balanced), tách train/test 80/20 có phân tầng, chọn ngưỡng phân loại trên tập validation.</li>
+                        </ul>
+                    </dd>
+                    <dt>Kết quả</dt>
+                    <dd>
+                        <ul class="steps">
+                            <li>Logistic Regression (balanced) đạt AUC 0,8259 trên 164.247 đơn kiểm tra. Với lớp đơn trễ: precision 0,93, recall 0,74.</li>
+                            <li>Mô phỏng kinh tế: giả định bồi thường 1,5 mỗi đơn trễ, 0,08 mỗi phút trễ, chi phí can thiệp 0,30 mỗi đơn và can thiệp giảm 35% số phút trễ, chi phí giảm 21,95% (từ 1.491.188 xuống 1.163.922 đơn vị chi phí giả định). Phân tích độ nhạy cho kết quả từ 11,6% đến 32,3% khi hiệu quả can thiệp thay đổi từ 20% đến 50%.</li>
+                        </ul>
+                    </dd>
+                    <dt>Hạn chế</dt>
+                    <dd class="note">Với ngưỡng 60 phút, 82,8% đơn bị gắn nhãn trễ nên nhãn bị lệch mạnh, vì vậy mô hình dùng class_weight và được đánh giá bằng AUC. Mức tiết kiệm 21,95% là kết quả mô phỏng theo các giả định trên, chưa phải số liệu vận hành thực tế.</dd>
+                </dl>
+                <div class="shots">
+                    <figure class="shot">
+                        <img src="images/p2_roc_curve.png" alt="Đường cong ROC của mô hình dự báo đơn trễ, AUC 0,8259" width="536" height="470">
+                        <figcaption>Đường cong ROC của mô hình cuối (AUC = 0,8259).</figcaption>
+                    </figure>
+                    <figure class="shot">
+                        <img src="images/p2_sensitivity.png" alt="Phân tích độ nhạy: mức tiết kiệm theo hiệu quả can thiệp" width="721" height="393">
+                        <figcaption>Mức tiết kiệm mô phỏng theo hiệu quả can thiệp.</figcaption>
+                    </figure>
+                </div>
+                <a href="https://colab.research.google.com/drive/19fwt1Pok6ik9NRHemRrf_Sghx2VMj44y?usp=sharing" class="btn" target="_blank" rel="noopener">Xem mã nguồn trên Google Colab</a>
+            </article>
 
             <article class="project-item">
                 <h3>Phân khúc khách hàng vay P2P Lending</h3>
@@ -210,90 +280,31 @@
                 </div>
                 <a href="https://colab.research.google.com/drive/1qF4-Y-Z8fmpatlpI_5j10JV8RMmDUhBv?usp=sharing" class="btn" target="_blank" rel="noopener">Xem mã nguồn trên Google Colab</a>
             </article>
-
-            <article class="project-item">
-                <h3>Dự báo đơn giao hàng trễ và tối ưu chi phí vận hành</h3>
-                <p class="tech">Python, PySpark, MongoDB, Dash Plotly, Scikit-Learn, Open-Meteo API</p>
-                <dl>
-                    <dt>Bài toán</dt>
-                    <dd>Dự báo đơn hàng có nguy cơ giao trễ (trên 60 phút) để doanh nghiệp can thiệp sớm và giảm chi phí vận hành.</dd>
-                    <dt>Cách làm</dt>
-                    <dd>
-                        <ul class="steps">
-                            <li>Dữ liệu LaDe (Cainiao) về đơn giao hàng tại Trùng Khánh, 05-11/2023: 931.351 đơn thô, còn 829.307 đơn sau khi loại thời gian lỗi, tọa độ bất thường và ngoại lai thời gian giao.</li>
-                            <li>Tạo đặc trưng: khoảng cách (haversine), khung giờ, thời tiết theo giờ từ Open-Meteo API, lịch nghỉ lễ Trung Quốc, tương tác mưa và giờ cao điểm, mật độ đơn theo giờ.</li>
-                            <li>Kiến trúc dữ liệu: MongoDB Atlas lưu 206 chỉ số KPI theo ngày, giờ và thành phố cùng mẫu 20.000 đơn; PySpark Structured Streaming xử lý micro-batch và cập nhật trạng thái shipper; dashboard Dash tự làm mới mỗi 10 giây.</li>
-                            <li>So sánh Logistic Regression và Random Forest (class_weight balanced), tách train/test 80/20 có phân tầng, chọn ngưỡng phân loại trên tập validation.</li>
-                        </ul>
-                    </dd>
-                    <dt>Kết quả</dt>
-                    <dd>
-                        <ul class="steps">
-                            <li>Logistic Regression (balanced) đạt AUC 0,8259 trên 164.247 đơn kiểm tra. Với lớp đơn trễ: precision 0,93, recall 0,74.</li>
-                            <li>Mô phỏng kinh tế: giả định bồi thường 1,5 mỗi đơn trễ, 0,08 mỗi phút trễ, chi phí can thiệp 0,30 mỗi đơn và can thiệp giảm 35% số phút trễ, chi phí giảm 21,95% (từ 1.491.188 xuống 1.163.922 đơn vị chi phí giả định). Phân tích độ nhạy cho kết quả từ 11,6% đến 32,3% khi hiệu quả can thiệp thay đổi từ 20% đến 50%.</li>
-                        </ul>
-                    </dd>
-                    <dt>Hạn chế</dt>
-                    <dd class="note">Với ngưỡng 60 phút, 82,8% đơn bị gắn nhãn trễ nên nhãn bị lệch mạnh, vì vậy mô hình dùng class_weight và được đánh giá bằng AUC. Mức tiết kiệm 21,95% là kết quả mô phỏng theo các giả định trên, chưa phải số liệu vận hành thực tế.</dd>
-                </dl>
-                <div class="shots">
-                    <figure class="shot">
-                        <img src="images/p2_roc_curve.png" alt="Đường cong ROC của mô hình dự báo đơn trễ, AUC 0,8259" width="536" height="470">
-                        <figcaption>Đường cong ROC của mô hình cuối (AUC = 0,8259).</figcaption>
-                    </figure>
-                    <figure class="shot">
-                        <img src="images/p2_sensitivity.png" alt="Phân tích độ nhạy: mức tiết kiệm theo hiệu quả can thiệp" width="721" height="393">
-                        <figcaption>Mức tiết kiệm mô phỏng theo hiệu quả can thiệp.</figcaption>
-                    </figure>
-                </div>
-                <!-- TODO: chạy dashboard Dash trong Colab, chụp màn hình rồi lưu images/p2_dashboard.png và thêm 1 <figure> ở đây -->
-                <a href="https://colab.research.google.com/drive/19fwt1Pok6ik9NRHemRrf_Sghx2VMj44y?usp=sharing" class="btn" target="_blank" rel="noopener">Xem mã nguồn trên Google Colab</a>
-            </article>
-
-            <article class="project-item">
-                <h3>Phân tích đơn hàng đa kênh trên Lazada, Shopee và TikTok Shop</h3>
-                <p class="tech">Python, Pandas, Google Colab, XlsxWriter, Parquet</p>
-                <dl>
-                    <dt>Bài toán</dt>
-                    <dd>Gom dữ liệu đơn hàng từ ba sàn thương mại điện tử có định dạng khác nhau về một bảng chuẩn, để đo doanh thu (GMV), sản phẩm bán chạy và tỷ lệ hủy, hoàn đơn theo nền tảng và cửa hàng.</dd>
-                    <dt>Cách làm</dt>
-                    <dd>
-                        <ul class="steps">
-                            <li>Đọc dữ liệu thô của từng sàn (Excel nhiều sheet cho Lazada, CSV cho Shopee và TikTok Shop), loại dòng trùng, làm sạch cột tiền và đưa về cùng một bộ cột chuẩn.</li>
-                            <li>Thống nhất trạng thái đơn của ba sàn thành bốn nhóm: Completed, In Transit, Cancelled, Returned.</li>
-                            <li>Shopee có dòng số lượng âm. Trước khi lấy giá trị tuyệt đối, kiểm tra xem tiền đơn có khớp công thức Số lượng x Đơn giá hay không.</li>
-                            <li>Ghép với bảng SKU master để lấy tên sản phẩm và danh mục, kiểm tra SKU trùng, SKU không ánh xạ được (gán nhóm Unmapped) và tên sản phẩm không nhất quán. Phép ghép được ràng buộc many-to-one để không làm đổi số dòng.</li>
-                            <li>Tính GMV trên các đơn Completed và In Transit theo tháng, nền tảng, cửa hàng, đối chiếu tổng GMV trước và sau khi nhóm. Lập top 10 SKU theo số lượng và doanh thu cho toàn công ty và từng cửa hàng.</li>
-                            <li>Tính tỷ lệ hủy và tỷ lệ hoàn ở cấp đơn hàng (một đơn nhiều dòng chỉ tính một lần), theo nền tảng và theo cửa hàng.</li>
-                        </ul>
-                    </dd>
-                    <dt>Kết quả</dt>
-                    <dd>
-                        <ul class="steps">
-                            <li>Một bảng đơn hàng chuẩn hóa cho cả ba sàn, xuất ra Parquet để dùng cho các bước phân tích sau.</li>
-                            <li>Chín bảng phân tích xuất ra một file Excel: GMV theo tháng, nền tảng và cửa hàng; top 10 SKU theo số lượng và doanh thu; tỷ lệ hủy, hoàn theo nền tảng và cửa hàng.</li>
-                        </ul>
-                    </dd>
-                    <dt>Hạn chế</dt>
-                    <dd class="note">GMV tính cả các đơn đang giao (In Transit), nên có thể cao hơn doanh thu thực nhận nếu một phần trong số đó bị hủy hoặc hoàn sau này.</dd>
-                </dl>
-                <!-- TODO: chạy notebook với dữ liệu thật, rồi thêm 1-2 số liệu nổi bật vào mục Kết quả (ví dụ GMV theo nền tảng, tỷ lệ hủy cao nhất) và 1 biểu đồ nếu có -->
-                <a href="https://colab.research.google.com/drive/1i55v1eCfjp3tTymFOWyCm-1kSm29rqM8?usp=sharing" class="btn" target="_blank" rel="noopener">Xem mã nguồn trên Google Colab</a>
-            </article>
         </section>
 
         <section id="experience">
-            <h2>Thực tập và chứng chỉ</h2>
+            <h2>Thực tập, Học vấn & Chứng chỉ</h2>
+            <div class="timeline-item">
+                <h3>Business Analyst / Data Analyst Intern, Sibafood (Phòng Phân tích Kết quả Kinh doanh)</h3>
+                <div class="when">11/2026 – Hiện tại</div>
+                <p>Phân tích và tái cấu trúc hệ thống phân cấp danh mục sản phẩm (SKU hierarchy) cho chuỗi bán lẻ SibaMart nhằm chuẩn hóa dữ liệu chủ (Master Data). Thu thập, làm sạch và phân tích dữ liệu giá bán, danh mục sản phẩm đối thủ cạnh tranh bằng Excel và SQL để phục vụ báo cáo hiệu quả kinh doanh.</p>
+            </div>
             <div class="timeline-item">
                 <h3>FinTech Intern, Nam A Bank (Phòng Giải pháp số)</h3>
-                <div class="when">03/2026 - 08/2026</div>
+                <div class="when">03/2026 – 08/2026</div>
                 <p>Phân tích quy trình ngân hàng số, hành trình khách hàng và luồng thanh toán để tìm điểm nghẽn. Tìm hiểu Open Banking và tích hợp API, lập tài liệu luồng kết nối với đối tác bằng sơ đồ quy trình và báo cáo.</p>
+            </div>
+            <div class="timeline-item">
+                <h3>Cử nhân Công nghệ Tài chính, Đại học Tài chính - Marketing (UFM)</h3>
+                <div class="when">09/2023 – 2026 (Đã tốt nghiệp – Có giấy chứng nhận tốt nghiệp tạm thời)</div>
             </div>
             <div class="timeline-item">
                 <h3>Chứng chỉ</h3>
                 <ul class="cert-list">
                     <li>Google Data Analytics Professional Certificate (09/2026)</li>
                     <li>Microsoft Office Specialist: Excel Associate và Word Associate (09/2025)</li>
+                    <li>Get Into Tech – Vietnam (03/2026)</li>
+                    <li>Aptis English Certificate, British Council – B1</li>
                     <li>AIESEC: Data Analysis Course (03/2023)</li>
                 </ul>
             </div>
@@ -304,6 +315,7 @@
             <ul class="contact-list">
                 <li>Email: <a href="mailto:vohongthu05@gmail.com">vohongthu05@gmail.com</a></li>
                 <li>Khu vực: TP. Hồ Chí Minh</li>
+                <li><a href="CV_Vo_Thi_Hong_Thu_SAP_Functional_Consultant.pdf" target="_blank" rel="noopener">Tải CV (PDF)</a></li>
             </ul>
         </section>
 

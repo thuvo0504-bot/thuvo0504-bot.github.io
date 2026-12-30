@@ -326,6 +326,17 @@
             color: white;
         }
 
+        /* BẢNG KẾT QUẢ VÀ BIỂU ĐỒ */
+        .note { color: var(--muted); font-size: 14px; }
+        .table-wrap { overflow-x: auto; }
+        table.result { border-collapse: collapse; width: 100%; font-size: 14px; }
+        table.result th, table.result td { border: 1px solid var(--line); padding: 7px 11px; text-align: left; white-space: nowrap; }
+        table.result th { background: var(--accent-light); color: var(--primary); }
+        .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 16px; margin-top: 18px; }
+        .shot { margin: 0; }
+        .shot img { max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; }
+        .shot figcaption { font-size: 13px; color: var(--muted); }
+
         /* EDUCATION */
 
         .education-item {
@@ -417,6 +428,7 @@
             <div class="nav-links">
                 <a href="#about">Giới thiệu</a>
                 <a href="#skills">Kỹ năng</a>
+                <a href="#experience">Kinh nghiệm</a>
                 <a href="#projects">Dự án</a>
                 <a href="#education">Học vấn</a>
                 <a href="#contact">Liên hệ</a>
@@ -451,17 +463,11 @@
                     Xem dự án
                 </a>
 
-                <a href="https://github.com/"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    GitHub
-                </a>
-
                 <a href="#contact">
                     Liên hệ
                 </a>
 
-                <a href="CV-Vo-Thi-Hong-Thu.pdf" download>
+                <a href="images/CV_Vo_Thi_Hong_Thu.pdf" download>
                     Tải CV
                 </a>
 
@@ -557,6 +563,14 @@
                         <li>SQL cơ bản</li>
                         <li>Python cơ bản</li>
                         <li>Pandas</li>
+                        <li>NumPy</li>
+                        <li>PySpark</li>
+                        <li>MongoDB</li>
+                        <li>Scikit-Learn</li>
+                        <li>K-Means</li>
+                        <li>Logistic Regression</li>
+                        <li>Matplotlib, Seaborn</li>
+                        <li>Dash Plotly</li>
                         <li>Data Cleaning</li>
                         <li>EDA</li>
                     </ul>
@@ -597,17 +611,127 @@
 
         </section>
 
+        <!-- EXPERIENCE -->
+
+        <section id="experience">
+
+            <h2>03. Kinh nghiệm thực tập</h2>
+
+            <div class="education-item">
+                <h3>Business Analyst / Data Analyst Intern, Sibafood</h3>
+                <p class="note">06/2026 – 12/2026</p>
+                <ul class="certificate-list">
+                    <li>Đối soát dữ liệu doanh thu và hàng hủy theo ngày, tuần của chuỗi siêu thị SibaMart và chuỗi nhà hàng Cơm Ngon, đảm bảo dữ liệu chính xác, đầy đủ và nhất quán cho báo cáo quản trị.</li>
+                    <li>Duy trì và chuẩn hóa SKU Master Data bán lẻ nhiều cấp bằng Excel và SharePoint Lists.</li>
+                    <li>Khảo sát giá đối thủ (Kingfood, WinMart) và phân tích dữ liệu giá, vận hành để hỗ trợ ra quyết định.</li>
+                </ul>
+            </div>
+
+            <div class="education-item">
+                <h3>FinTech Intern, Nam A Bank (Phòng Giải pháp số)</h3>
+                <p class="note">12/2025 – 05/2026</p>
+                <ul class="certificate-list">
+                    <li>Phân tích quy trình ngân hàng số, hành trình khách hàng và luồng thanh toán để tìm điểm nghẽn và cơ hội cải thiện.</li>
+                    <li>Nghiên cứu Open Banking và tích hợp API, lập tài liệu quy trình hệ thống và luồng kết nối đối tác bằng sơ đồ và báo cáo.</li>
+                    <li>Rà soát quy trình vận hành để phát hiện các vấn đề tiềm ẩn trong luồng hệ thống.</li>
+                </ul>
+            </div>
+
+        </section>
+
         <!-- PROJECTS -->
 
         <section id="projects">
 
-            <h2>03. Dự án tiêu biểu</h2>
+            <h2>04. Dự án tiêu biểu</h2>
 
-            <!-- PROJECT 01 -->
+            <article class="project-item">
+                <span class="project-number">PROJECT 01</span>
+                <h3>Phân khúc khách hàng vay P2P Lending</h3>
+                <p class="tech">Python, Pandas, Scikit-Learn, Google Colab, Kaggle API</p>
+                <dl>
+                    <dt>Bài toán</dt>
+                    <dd>Chia khách hàng vay trên Lending Club thành các nhóm có hồ sơ rủi ro và chi phí vốn khác nhau, để hỗ trợ định giá khoản vay và quản trị rủi ro tín dụng.</dd>
+                    <dt>Cách làm</dt>
+                    <dd>
+                        <ul class="steps">
+                            <li>Lọc giai đoạn 2007-2015, từ 2.260.668 xuống 887.440 khoản vay. Chọn 17 biến về khoản vay, thu nhập, xếp hạng tín dụng và lịch sử tín dụng.</li>
+                            <li>Điền giá trị thiếu bằng median (mỗi biến thiếu tối đa 5,6%), cắt ngoại lai ở phân vị 1% và 99%, chuẩn hóa bằng StandardScaler.</li>
+                            <li>Thử k từ 2 đến 8 với Silhouette, Davies-Bouldin và Calinski-Harabasz. Chọn k=3 dù k=2 có Silhouette cao nhất, vì 2 nhóm quá thô để phân khúc, còn 3 nhóm cân đối và giải thích được.</li>
+                            <li>Phân cụm bằng MiniBatchKMeans. Mã nguồn tải dữ liệu tự động qua Kaggle API nên không cần lưu file dữ liệu lớn.</li>
+                        </ul>
+                    </dd>
+                    <dt>Kết quả</dt>
+                    <dd>
+                        <div class="table-wrap">
+                            <table class="result">
+                                <thead><tr><th>Nhóm</th><th>Tỷ lệ</th><th>Lãi suất TB</th><th>Khoản vay TB</th><th>Kỳ hạn TB</th></tr></thead>
+                                <tbody>
+                                    <tr><td>Tín dụng tốt, rủi ro thấp</td><td>39,64%</td><td>9,33%</td><td>13.367 USD</td><td>38,3 tháng</td></tr>
+                                    <tr><td>Vay nhỏ, chi phí vốn cao</td><td>35,97%</td><td>15,36%</td><td>9.835 USD</td><td>42,2 tháng</td></tr>
+                                    <tr><td>Vay lớn, rủi ro cao hơn</td><td>24,40%</td><td>16,46%</td><td>24.283 USD</td><td>52,7 tháng</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </dd>
+                    <dt>Hạn chế</dt>
+                    <dd class="note">Silhouette của mô hình k=3 là 0,106, nghĩa là các cụm chồng lấn một phần. Kết quả phù hợp để mô tả phân khúc hơn là phân loại cứng từng khách hàng.</dd>
+                </dl>
+                <div class="shots">
+                    <figure class="shot">
+                        <img src="images/p1_pca_clusters.png" alt="Biểu đồ PCA 2D thể hiện 3 cụm khách hàng vay" width="845" height="626">
+                        <figcaption>3 cụm khách hàng trên không gian PCA 2D.</figcaption>
+                    </figure>
+                    <figure class="shot">
+                        <img src="images/p1_cluster_profile_heatmap.png" alt="Heatmap giá trị trung bình các đặc trưng theo cụm" width="1062" height="634">
+                        <figcaption>Giá trị trung bình các đặc trưng theo từng cụm.</figcaption>
+                    </figure>
+                </div>
+                <div class="project-links"><a href="https://colab.research.google.com/drive/1qF4-Y-Z8fmpatlpI_5j10JV8RMmDUhBv?usp=sharing" target="_blank" rel="noopener">Xem mã nguồn trên Google Colab</a></div>
+            </article>
+
+            <article class="project-item">
+                <span class="project-number">PROJECT 02</span>
+                <h3>Dự báo đơn giao hàng trễ và tối ưu chi phí vận hành</h3>
+                <p class="tech">Python, PySpark, MongoDB, Dash Plotly, Scikit-Learn, Open-Meteo API</p>
+                <dl>
+                    <dt>Bài toán</dt>
+                    <dd>Dự báo đơn hàng có nguy cơ giao trễ (trên 60 phút) để doanh nghiệp can thiệp sớm và giảm chi phí vận hành.</dd>
+                    <dt>Cách làm</dt>
+                    <dd>
+                        <ul class="steps">
+                            <li>Dữ liệu LaDe (Cainiao) về đơn giao hàng tại Trùng Khánh, 05-11/2023: 931.351 đơn thô, còn 829.307 đơn sau khi loại thời gian lỗi, tọa độ bất thường và ngoại lai thời gian giao.</li>
+                            <li>Tạo đặc trưng: khoảng cách (haversine), khung giờ, thời tiết theo giờ từ Open-Meteo API, lịch nghỉ lễ Trung Quốc, tương tác mưa và giờ cao điểm, mật độ đơn theo giờ.</li>
+                            <li>Kiến trúc dữ liệu: MongoDB Atlas lưu 206 chỉ số KPI theo ngày, giờ và thành phố cùng mẫu 20.000 đơn; PySpark Structured Streaming xử lý micro-batch và cập nhật trạng thái shipper; dashboard Dash tự làm mới mỗi 10 giây.</li>
+                            <li>So sánh Logistic Regression và Random Forest (class_weight balanced), tách train/test 80/20 có phân tầng, chọn ngưỡng phân loại trên tập validation.</li>
+                        </ul>
+                    </dd>
+                    <dt>Kết quả</dt>
+                    <dd>
+                        <ul class="steps">
+                            <li>Logistic Regression (balanced) đạt AUC 0,8259 trên 164.247 đơn kiểm tra. Với lớp đơn trễ: precision 0,93, recall 0,74.</li>
+                            <li>Mô phỏng kinh tế: giả định bồi thường 1,5 mỗi đơn trễ, 0,08 mỗi phút trễ, chi phí can thiệp 0,30 mỗi đơn và can thiệp giảm 35% số phút trễ, chi phí giảm 21,95% (từ 1.491.188 xuống 1.163.922 đơn vị chi phí giả định). Phân tích độ nhạy cho kết quả từ 11,6% đến 32,3% khi hiệu quả can thiệp thay đổi từ 20% đến 50%.</li>
+                        </ul>
+                    </dd>
+                    <dt>Hạn chế</dt>
+                    <dd class="note">Với ngưỡng 60 phút, 82,8% đơn bị gắn nhãn trễ nên nhãn bị lệch mạnh, vì vậy mô hình dùng class_weight và được đánh giá bằng AUC. Mức tiết kiệm 21,95% là kết quả mô phỏng theo các giả định trên, chưa phải số liệu vận hành thực tế.</dd>
+                </dl>
+                <div class="shots">
+                    <figure class="shot">
+                        <img src="images/p2_roc_curve.png" alt="Đường cong ROC của mô hình dự báo đơn trễ, AUC 0,8259" width="536" height="470">
+                        <figcaption>Đường cong ROC của mô hình cuối (AUC = 0,8259).</figcaption>
+                    </figure>
+                    <figure class="shot">
+                        <img src="images/p2_sensitivity.png" alt="Phân tích độ nhạy: mức tiết kiệm theo hiệu quả can thiệp" width="721" height="393">
+                        <figcaption>Mức tiết kiệm mô phỏng theo hiệu quả can thiệp.</figcaption>
+                    </figure>
+                </div>
+                <div class="project-links"><a href="https://colab.research.google.com/drive/19fwt1Pok6ik9NRHemRrf_Sghx2VMj44y?usp=sharing" target="_blank" rel="noopener">Xem mã nguồn trên Google Colab</a></div>
+            </article>
 
             <article class="project-item">
 
-                <span class="project-number">PROJECT 01</span>
+                <span class="project-number">PROJECT 03</span>
 
                 <h3>
                     Chuẩn hóa dữ liệu đơn hàng đa kênh & SKU Master
@@ -650,117 +774,6 @@
 
                 </dl>
 
-                <div class="project-links">
-                    <a href="#" target="_blank">Chi tiết dự án</a>
-                </div>
-
-            </article>
-
-            <!-- PROJECT 02 -->
-
-            <article class="project-item">
-
-                <span class="project-number">PROJECT 02</span>
-
-                <h3>
-                    Phân tích và dự báo nguy cơ giao hàng trễ
-                </h3>
-
-                <p class="tech">
-                    Python | Pandas | Data Analysis | Machine Learning
-                </p>
-
-                <dl>
-
-                    <dt>Bài toán</dt>
-
-                    <dd>
-                        Tìm hiểu các yếu tố có thể ảnh hưởng đến
-                        khả năng giao hàng đúng hạn và xây dựng
-                        phương pháp hỗ trợ nhận diện đơn hàng
-                        có nguy cơ giao trễ.
-                    </dd>
-
-                    <dt>Phạm vi thực hiện</dt>
-
-                    <dd>
-                        <ul>
-                            <li>Khám phá và làm sạch dữ liệu.</li>
-                            <li>Phân tích các biến liên quan đến quá trình giao hàng.</li>
-                            <li>Trực quan hóa các xu hướng trong dữ liệu.</li>
-                            <li>Tìm hiểu và ứng dụng mô hình dự báo phù hợp.</li>
-                            <li>Đánh giá kết quả và đề xuất hướng cải thiện.</li>
-                        </ul>
-                    </dd>
-
-                    <dt>Giá trị hướng đến</dt>
-
-                    <dd>
-                        Hỗ trợ nhận diện sớm các đơn hàng có nguy cơ
-                        giao trễ, từ đó cung cấp thêm thông tin cho
-                        hoạt động theo dõi và vận hành.
-                    </dd>
-
-                </dl>
-
-                <div class="project-links">
-                    <a href="#" target="_blank">Chi tiết dự án</a>
-                </div>
-
-            </article>
-
-            <!-- PROJECT 03 -->
-
-            <article class="project-item">
-
-                <span class="project-number">PROJECT 03</span>
-
-                <h3>
-                    Phân khúc khách hàng trong lĩnh vực P2P Lending
-                </h3>
-
-                <p class="tech">
-                    Python | Data Analysis | Customer Segmentation
-                </p>
-
-                <dl>
-
-                    <dt>Bài toán</dt>
-
-                    <dd>
-                        Tìm hiểu đặc điểm khách hàng trong lĩnh vực
-                        cho vay ngang hàng và phân tích khả năng
-                        phân chia khách hàng thành các nhóm có
-                        đặc điểm tương đồng.
-                    </dd>
-
-                    <dt>Phạm vi thực hiện</dt>
-
-                    <dd>
-                        <ul>
-                            <li>Khám phá cấu trúc dữ liệu khách hàng.</li>
-                            <li>Xử lý dữ liệu thiếu và kiểm tra tính nhất quán.</li>
-                            <li>Phân tích đặc điểm và hành vi khách hàng.</li>
-                            <li>Tìm hiểu phương pháp phân cụm.</li>
-                            <li>Diễn giải đặc điểm của từng nhóm dưới góc độ nghiệp vụ.</li>
-                        </ul>
-                    </dd>
-
-                    <dt>Giá trị hướng đến</dt>
-
-                    <dd>
-                        Hỗ trợ hiểu rõ hơn về sự khác biệt giữa
-                        các nhóm khách hàng, làm cơ sở tham khảo
-                        cho việc phân tích nhu cầu và định hướng
-                        dịch vụ tài chính phù hợp.
-                    </dd>
-
-                </dl>
-
-                <div class="project-links">
-                    <a href="#" target="_blank">Chi tiết dự án</a>
-                </div>
-
             </article>
 
         </section>
@@ -769,7 +782,7 @@
 
         <section id="education">
 
-            <h2>04. Học vấn & Chứng chỉ</h2>
+            <h2>05. Học vấn & Chứng chỉ</h2>
 
             <div class="education-item">
 
@@ -794,8 +807,9 @@
                 <h3>Chứng chỉ</h3>
 
                 <ul class="certificate-list">
-                    <li>Google Data Analytics Professional Certificate</li>
-                    <li>Microsoft Excel Certificate</li>
+                    <li>Google Data Analytics Professional Certificate (09/2026)</li>
+                    <li>Microsoft Office Specialist: Excel Associate và Word Associate (09/2025)</li>
+                    <li>AIESEC: Data Analysis Course (03/2023)</li>
                     <li>Aptis English – B1</li>
                 </ul>
 
@@ -807,28 +821,19 @@
 
         <section id="contact">
 
-            <h2>05. Liên hệ</h2>
+            <h2>06. Liên hệ</h2>
 
             <p>
                 Mình luôn sẵn sàng học hỏi và tìm kiếm cơ hội
-                thực tập trong lĩnh vực Data Analytics và FinTech.
+                ở vị trí Junior Data Analyst.
             </p>
 
             <div class="contact-box">
 
                 <p>
                     <strong>Email:</strong>
-                    <a href="mailto:your-email@gmail.com">
-                        your-email@gmail.com
-                    </a>
-                </p>
-
-                <p>
-                    <strong>GitHub:</strong>
-                    <a href="https://github.com/"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        github.com/your-username
+                    <a href="mailto:vohongthu05@gmail.com">
+                        vohongthu05@gmail.com
                     </a>
                 </p>
 

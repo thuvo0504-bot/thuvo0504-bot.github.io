@@ -467,10 +467,6 @@
                     Liên hệ
                 </a>
 
-                <a href="images/CV_Vo_Thi_Hong_Thu.pdf" download>
-                    Tải CV
-                </a>
-
             </div>
 
         </div>
@@ -730,50 +726,31 @@
             </article>
 
             <article class="project-item">
-
                 <span class="project-number">PROJECT 03</span>
-
-                <h3>
-                    Chuẩn hóa dữ liệu đơn hàng đa kênh & SKU Master
-                </h3>
-
-                <p class="tech">
-                    Excel | Data Cleaning | Data Standardization
-                </p>
-
+                <h3>Phân tích đơn hàng thương mại điện tử đa sàn</h3>
+                <p class="tech">Python, Pandas, Google Colab</p>
                 <dl>
-
                     <dt>Bài toán</dt>
-
+                    <dd>Gộp dữ liệu đơn hàng Lazada, Shopee và TikTok Shop để theo dõi GMV, top 10 SKU, tỷ lệ hủy và hoàn đơn.</dd>
+                    <dt>Cách làm</dt>
                     <dd>
-                        Dữ liệu sản phẩm và đơn hàng từ nhiều nguồn
-                        có thể xuất hiện sự khác biệt về mã sản phẩm,
-                        tên gọi và cách phân loại, gây khó khăn cho
-                        quá trình tổng hợp và đối chiếu dữ liệu.
-                    </dd>
-
-                    <dt>Phạm vi thực hiện</dt>
-
-                    <dd>
-                        <ul>
-                            <li>Rà soát và chuẩn hóa thông tin sản phẩm.</li>
-                            <li>Đối chiếu mã SKU và tên sản phẩm.</li>
-                            <li>Phân loại sản phẩm theo hệ thống danh mục.</li>
-                            <li>Kiểm tra dữ liệu thiếu, trùng lặp và sai lệch.</li>
-                            <li>Xây dựng bảng dữ liệu phục vụ tổng hợp và đối chiếu.</li>
+                        <ul class="steps">
+                            <li>Gộp dữ liệu 3 sàn thành một bảng chuẩn: loại trùng lặp, làm sạch trường tiền tệ, thống nhất trạng thái đơn (Completed, In Transit, Cancelled, Returned).</li>
+                            <li>Đối chiếu số lượng âm của Shopee với |số lượng| × đơn giá trước khi sửa.</li>
+                            <li>Ghép SKU với danh mục chuẩn (many-to-one merge), gắn nhãn các SKU chưa khớp.</li>
                         </ul>
                     </dd>
-
-                    <dt>Giá trị hướng đến</dt>
-
+                    <dt>Kết quả</dt>
                     <dd>
-                        Hỗ trợ tăng tính nhất quán của dữ liệu,
-                        giảm sai sót trong quá trình tổng hợp
-                        và tạo nền tảng cho hoạt động báo cáo.
+                        <ul class="steps">
+                            <li>GMV theo tháng, sàn và gian hàng.</li>
+                            <li>Top 10 SKU theo số lượng và doanh thu.</li>
+                            <li>Tỷ lệ hủy và hoàn đơn ở cấp đơn hàng.</li>
+                            <li>Xuất 9 bảng phân tích ra Excel.</li>
+                        </ul>
                     </dd>
-
                 </dl>
-
+                <div class="project-links"><a href="https://colab.research.google.com/drive/1i55v1eCfjp3tTymFOWyCm-1kSm29rqM8?usp=sharing" target="_blank" rel="noopener">Xem mã nguồn trên Google Colab</a></div>
             </article>
 
         </section>
